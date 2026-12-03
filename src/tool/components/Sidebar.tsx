@@ -30,7 +30,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ state, onChange, onApplyPreset
   return (
     <div className="h-full space-y-6 overflow-y-auto p-4 text-sm" data-testid="csv-json-sidebar">
       <section>
-        <h3 className="mb-2 text-xs font-semibold tracking-wide text-gray-500 uppercase dark:text-gray-400">
+        <h3 className="mb-2 text-xs font-semibold tracking-wide text-gray-600 uppercase dark:text-gray-300">
           Sample presets
         </h3>
         <ul className="space-y-1">
@@ -43,7 +43,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ state, onChange, onApplyPreset
                 className="flex min-h-11 w-full items-center justify-between gap-2 rounded-md px-2 text-left text-xs text-gray-700 transition hover:bg-blue-600/10 hover:text-blue-700 dark:text-gray-200 dark:hover:text-blue-300"
               >
                 <span>{preset.label}</span>
-                <span className="text-gray-400 dark:text-gray-500">
+                <span className="text-gray-600 dark:text-gray-300">
                   {preset.mode === 'csvToJson' ? 'CSV → JSON' : 'JSON → CSV'}
                 </span>
               </button>
@@ -52,7 +52,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ state, onChange, onApplyPreset
         </ul>
       </section>
       <section>
-        <h3 className="mb-2 text-xs font-semibold tracking-wide text-gray-500 uppercase dark:text-gray-400">
+        <h3 className="mb-2 text-xs font-semibold tracking-wide text-gray-600 uppercase dark:text-gray-300">
           Current state
         </h3>
         <ul className="space-y-1 text-xs" data-testid="sidebar-summary">
@@ -90,7 +90,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ state, onChange, onApplyPreset
       </section>
 
       <section>
-        <h3 className="mb-2 text-xs font-semibold tracking-wide text-gray-500 uppercase dark:text-gray-400">
+        <h3 className="mb-2 text-xs font-semibold tracking-wide text-gray-600 uppercase dark:text-gray-300">
           How it converts
         </h3>
         <p className="text-xs text-gray-600 dark:text-gray-300">
@@ -101,7 +101,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ state, onChange, onApplyPreset
       </section>
 
       <section>
-        <h3 className="mb-2 text-xs font-semibold tracking-wide text-gray-500 uppercase dark:text-gray-400">
+        <h3 className="mb-2 text-xs font-semibold tracking-wide text-gray-600 uppercase dark:text-gray-300">
           Keyboard shortcuts
         </h3>
         <ul className="space-y-1">
@@ -114,13 +114,13 @@ export const Sidebar: React.FC<SidebarProps> = ({ state, onChange, onApplyPreset
             </li>
           ))}
         </ul>
-        <p className="mt-2 text-[11px] text-gray-500 dark:text-gray-400">
+        <p className="mt-2 text-[11px] text-gray-600 dark:text-gray-300">
           Letter shortcuts are ignored while you are typing in the input field.
         </p>
       </section>
 
       <section>
-        <h3 className="mb-2 text-xs font-semibold tracking-wide text-gray-500 uppercase dark:text-gray-400">
+        <h3 className="mb-2 text-xs font-semibold tracking-wide text-gray-600 uppercase dark:text-gray-300">
           Privacy
         </h3>
         <p className="text-xs text-gray-600 dark:text-gray-300">
@@ -130,7 +130,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ state, onChange, onApplyPreset
       </section>
 
       <section>
-        <h3 className="mb-2 text-xs font-semibold tracking-wide text-gray-500 uppercase dark:text-gray-400">
+        <h3 className="mb-2 text-xs font-semibold tracking-wide text-gray-600 uppercase dark:text-gray-300">
           Share
         </h3>
         <p className="text-xs text-gray-600 dark:text-gray-300">

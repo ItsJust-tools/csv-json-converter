@@ -54,13 +54,13 @@ const panelClass =
 const headerClass =
   'flex flex-wrap items-center justify-between gap-2 border-b border-gray-200 px-4 py-3 dark:border-gray-700';
 
-const labelClass = 'text-xs font-semibold tracking-wide text-gray-500 uppercase dark:text-gray-400';
+const labelClass = 'text-xs font-semibold tracking-wide text-gray-600 uppercase dark:text-gray-300';
 
 const controlClass =
   'min-h-11 rounded-md border border-gray-300 bg-white px-3 text-sm text-gray-900 dark:border-gray-600 dark:bg-gray-800 dark:text-gray-100';
 
 const textareaClass =
-  'h-full w-full resize-none bg-transparent p-4 font-mono text-sm text-gray-900 outline-none placeholder:text-gray-400 dark:text-gray-100 dark:placeholder:text-gray-500';
+  'h-full w-full resize-none bg-transparent p-4 font-mono text-sm text-gray-900 outline-none placeholder:text-gray-600 dark:text-gray-100 dark:placeholder:text-gray-300';
 
 function PreviewTable({ state, result }: { state: ToolState; result: ReturnType<typeof convert> }) {
   if (!result.hasOutput || !result.output) return null;
@@ -92,7 +92,7 @@ function PreviewTable({ state, result }: { state: ToolState; result: ReturnType<
   if (headers.length === 0) return null;
 
   const cell = (v: JsonValue) =>
-    v === null ? <span className="text-gray-400">∅</span> : typeof v === 'boolean' ? String(v) : v;
+    v === null ? <span className="text-gray-600">∅</span> : typeof v === 'boolean' ? String(v) : v;
 
   return (
     <section className={panelClass} aria-label="Table preview" data-testid="preview-panel">
@@ -140,7 +140,7 @@ function PreviewTable({ state, result }: { state: ToolState; result: ReturnType<
           </tbody>
         </table>
         {rows.length > 200 && (
-          <p className="px-3 py-2 text-xs text-gray-500 dark:text-gray-400">
+          <p className="px-3 py-2 text-xs text-gray-600 dark:text-gray-300">
             Showing the first 200 rows of {rows.length}.
           </p>
         )}
@@ -212,7 +212,7 @@ export const Canvas: React.FC<CanvasProps> = ({ state, onChange, onApplyPreset }
         checked={state.headerRow}
         onChange={(e) => update({ headerRow: e.target.checked })}
         data-testid="header-row-toggle"
-        className="h-4 w-4 accent-blue-600"
+        className="h-8 w-8 cursor-pointer rounded accent-blue-600"
         aria-label="Treat first row as header"
       />
       <span>First row is header</span>
@@ -270,7 +270,7 @@ export const Canvas: React.FC<CanvasProps> = ({ state, onChange, onApplyPreset }
                 {formatBytes(inputBytes)}
               </span>
             </div>
-            <span className="text-sm text-gray-400 dark:text-gray-500" aria-hidden="true">
+            <span className="text-sm text-gray-600 dark:text-gray-300" aria-hidden="true">
               →
             </span>
           </header>
@@ -329,7 +329,7 @@ export const Canvas: React.FC<CanvasProps> = ({ state, onChange, onApplyPreset }
                 className="flex h-full items-center justify-center p-4"
                 data-testid="output-empty"
               >
-                <p className="text-sm text-gray-400 dark:text-gray-500">
+                <p className="text-sm text-gray-600 dark:text-gray-300">
                   {isCsvToJson
                     ? 'The JSON output appears here instantly as you type.'
                     : 'The CSV output appears here instantly as you type.'}

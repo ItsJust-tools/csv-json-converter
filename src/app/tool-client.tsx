@@ -196,7 +196,7 @@ export default function ToolClient() {
   );
 
   const canvasContent = (
-    <div ref={canvasRef}>
+    <div ref={canvasRef} className="flex min-w-0 flex-1 flex-col">
       <Canvas
         state={state}
         onChange={(next) => setToolData(() => next)}
